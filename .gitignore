@@ -1,3 +1,4 @@
 build/
 *.o
 robot_sim
+robot_sim_sdl
